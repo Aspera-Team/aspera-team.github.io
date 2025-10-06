@@ -1,5 +1,6 @@
 import Header from './components/Header';
 import TeamCard from './components/TeamCard';
+import Card from './components/Card';
 import DarkVeil from './components/DarkVeil';
 import TextType from './components/TextType';
 import RotatingText from './components/RotatingText';
@@ -139,16 +140,16 @@ function App() {
               <h2 className="text-4xl md:text-5xl font-bold text-white leading-tight mb-6">Проекты</h2>
               <p className="text-lg text-gray-400 mb-12">Наши инновационные разработки и достижения</p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-gray-900/40 border border-purple-500/20 rounded-2xl p-8 card-glow">
+                <Card>
                   <h3 className="text-2xl font-bold text-white mb-4">Aspera Messenger</h3>
                   <p className="text-gray-400">
                     Основной продукт - безопасный мессенджер с современной архитектурой
                   </p>
-                </div>
-                <div className="bg-gray-900/40 border border-purple-500/20 rounded-2xl p-8 card-glow">
+                </Card>
+                <Card>
                   <h3 className="text-2xl font-bold text-white mb-4">Операционная система с нуля</h3>
                   <p className="text-gray-400">Разработка собственной операционной системы</p>
-                </div>
+                </Card>
               </div>
             </div>
           </section>
@@ -159,7 +160,7 @@ function App() {
               <h2 className="text-4xl md:text-5xl font-bold text-white leading-tight mb-6">Поддержка и Сообщество</h2>
               <p className="text-lg text-gray-400 mb-12">Оставайтесь на связи с нами</p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="bg-gray-900/40 border border-purple-500/20 rounded-2xl p-8 card-glow">
+                <Card>
                   <h3 className="text-2xl font-bold text-white mb-4">Telegram бот</h3>
                   <p className="text-gray-400 mb-4">
                     Наш бот поможет вам с поддержкой и предоставит всю необходимую информацию
@@ -172,8 +173,8 @@ function App() {
                   >
                     @kot_az_bot
                   </a>
-                </div>
-                <div className="bg-gray-900/40 border border-purple-500/20 rounded-2xl p-8 card-glow">
+                </Card>
+                <Card>
                   <h3 className="text-2xl font-bold text-white mb-4">Telegram канал</h3>
                   <p className="text-gray-400 mb-4">
                     Подписывайтесь на наш канал, чтобы быть в курсе всех новостей и обновлений
@@ -186,7 +187,7 @@ function App() {
                   >
                     t.me/aspera_team
                   </a>
-                </div>
+                </Card>
               </div>
             </div>
           </section>
