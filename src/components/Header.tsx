@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import GradientText from './GradientText';
 
 export default function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -20,8 +21,12 @@ export default function Header() {
     >
       <div className="container mx-auto px-6 py-5">
         <div className="flex justify-between items-center">
-          <div className="text-2xl font-extrabold tracking-widest gradient-text">ASPERA</div>
-          
+
+<GradientText colors={['#a855f7', '#ec4899', '#3b82f6']} 
+className="text-2xl font-extrabold tracking-widest !mx-0 !max-w-none">
+  ASPERA
+</GradientText>
+
           <nav className="hidden md:flex items-center space-x-10 text-gray-300">
             <a href="#home" className="hover:text-white transition-colors">
               Главная

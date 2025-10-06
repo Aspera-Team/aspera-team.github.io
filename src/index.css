@@ -1,10 +1,49 @@
 @import "tailwindcss";
 
 @layer base {
+  html, body, #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+  
   body {
     font-family: 'Inter', sans-serif;
-    background-color: #110e23;
     overflow-x: hidden;
+  }
+  
+  /* Стилизация полосы прокрутки */
+  ::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: #0f0f0f;
+    border-radius: 10px;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #a855f7 0%, #ec4899 50%, #3b82f6 100%);
+    border-radius: 10px;
+    border: 2px solid #0f0f0f;
+    transition: all 0.3s ease;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(135deg, #b468f8 0%, #f05ba3 50%, #4c8ff7 100%);
+    border: 2px solid #1a1a1a;
+  }
+  
+  ::-webkit-scrollbar-thumb:active {
+    background: linear-gradient(135deg, #c27bf9 0%, #f46bb3 50%, #5d9ff8 100%);
+  }
+  
+  /* Firefox */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #a855f7 #0f0f0f;
   }
 }
 
